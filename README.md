@@ -11,7 +11,7 @@ Test set: 831,123 transactions (2,464 fraudulent). PaySim fraud occurs only in T
 | Model | ROC-AUC | PR-AUC | Precision | Recall | F1 |
 |---|---|---|---|---|---|
 | Isolation Forest | 0.900 | 0.041 | 0.074 | 0.198 | 0.108 |
-| Bayesian Network | 0.984 | 0.478 | 0.488 | 0.517 | 0.502 |
+| Bayesian Network | 0.984 | 0.479 | 0.490 | 0.516 | 0.503 |
 
 The Bayesian Network detects about half of the fraud with roughly 78% fewer false alarms than the Isolation Forest. Because fraud is so rare (0.3% of the filtered data), PR-AUC, precision, recall and F1 are reported instead of accuracy.
 
